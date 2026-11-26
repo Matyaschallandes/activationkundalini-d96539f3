@@ -17,7 +17,7 @@ const cantons = [
 const SeancesDistance = () => (
   <SimplePage
     title="Séances à distance en Suisse romande | Karmaequilego"
-    description="Activation Kundalini et soin chamanique à distance, en visio ou par téléphone, partout en Suisse romande. Prix libre, 1re heure offerte."
+    description="Activation Kundalini et soin chamanique à distance, en visio ou par téléphone, partout en Suisse romande. Prix libre, lecture de colonne offerte."
     path="/seances-a-distance-suisse-romande"
     h1="Séances à distance en Suisse romande"
     crumb="Séances à distance"
@@ -49,7 +49,7 @@ const SeancesDistance = () => (
 
     <h2>Durée et prix</h2>
     <p>
-      Compte environ 1h30 à 2h pour une séance complète. La première heure de découverte est offerte. Toutes les séances sont ensuite à <strong>prix libre</strong> : tu donnes ce qui te semble juste selon tes moyens. Des montants de référence sont indiqués sur la page <Link to="/offres">Offres</Link>, mais l'argent ne doit jamais être un obstacle.
+      Compte environ 1h30 à 2h pour une séance complète. La lecture de ta colonne vertébrale et un entretien de 30 minutes sont offerts ; le soin complet de 2h est à 120 CHF. Toutes les séances sont ensuite à <strong>prix libre</strong> : tu donnes ce qui te semble juste selon tes moyens. Des montants de référence sont indiqués sur la page <Link to="/offres">Offres</Link>, mais l'argent ne doit jamais être un obstacle.
     </p>
 
     <h2>Le matériel nécessaire</h2>

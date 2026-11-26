@@ -52,7 +52,7 @@ const Index = () => {
     <Layout>
       <Seo
         title="Guérisseur & Chamane à Neuchâtel | Activation Kundalini"
-        description="Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. 1re heure offerte. ★ 4,9/5 sur Google"
+        description="Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Lecture de colonne offerte. ★ 4,9/5 sur Google"
         path="/"
         jsonLd={[organizationLd, websiteLd, homeFaqJsonLd]}
       />

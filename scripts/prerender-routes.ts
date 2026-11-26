@@ -73,7 +73,7 @@ export const routes: RouteSnapshot[] = [
     path: "/",
     title: "Guérisseur & Chamane à Neuchâtel | Activation Kundalini",
     description:
-      "Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. 1re heure offerte. ★ 4,9/5 sur Google",
+      "Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Lecture de colonne offerte. ★ 4,9/5 sur Google",
     canonical: `${BASE}/`,
     content: `
 ${commonNav}
@@ -119,15 +119,15 @@ ${commonFooter}`,
   },
   {
     path: "/la-kundalini",
-    title: "Activation Kundalini : ce qui se passe vraiment | Suisse — 1h offerte",
+    title: "Activation Kundalini : ce qui se passe vraiment | Suisse — lecture offerte",
     description:
-      "Activation Kundalini en Suisse romande : comment l'énergie remonte la colonne, ce que le corps libère, le déroulement d'une séance, à qui elle s'adresse. Bevaix (Neuchâtel) ou à distance. Première heure offerte.",
+      "Activation Kundalini en Suisse romande : comment l'énergie remonte la colonne, ce que le corps libère, le déroulement d'une séance, à qui elle s'adresse. Bevaix (Neuchâtel) ou à distance. Lecture de la colonne vertébrale offerte.",
     canonical: `${BASE}/la-kundalini`,
     content: `
 ${commonNav}
 <main>
   <h1>Activation Kundalini — ce qui se passe vraiment pendant une séance</h1>
-  <p>La Kundalini est l'énergie de vie qui sommeille à la base de la colonne vertébrale. Lorsqu'elle est activée, elle remonte le long de la colonne et vient dissoudre les blocages sur son passage : le corps peut alors décharger ce qu'il n'a jamais pu exprimer. Séances à Bevaix (canton de Neuchâtel) et à distance partout en Suisse romande, en prix libre. <a href="/offre-decouverte-gratuite">Première heure découverte offerte</a>.</p>
+  <p>La Kundalini est l'énergie de vie qui sommeille à la base de la colonne vertébrale. Lorsqu'elle est activée, elle remonte le long de la colonne et vient dissoudre les blocages sur son passage : le corps peut alors décharger ce qu'il n'a jamais pu exprimer. Séances à Bevaix (canton de Neuchâtel) et à distance partout en Suisse romande, en prix libre. <a href="/offre-decouverte-gratuite">Lecture de la colonne vertébrale et entretien de 30 min offerts</a>.</p>
 
   <h2>Qu'est-ce que l'activation Kundalini ?</h2>
   <p>Ce n'est pas une croyance à adopter, mais une expérience corporelle. Par l'alchimie respiratoire, la respiration devient le levier qui relance la circulation énergétique. L'énergie monte, rencontre les zones figées — bassin, ventre, plexus, gorge — et les remet en mouvement. Beaucoup de personnes ressentent des vagues de chaleur, des tremblements légers, des larmes qui viennent sans raison, puis un grand calme.</p>
@@ -145,7 +145,7 @@ ${commonNav}
   <p>Aux personnes qui traversent un <a href="/accompagnement-burn-out-suisse-romande">burn-out</a>, une <a href="/retrouver-energie-fatigue-chronique">fatigue chronique</a>, des <a href="/apaiser-anxiete-angoisses">angoisses</a>, une <a href="/retrouver-elan-baisse-de-moral">baisse de moral</a>, un deuil, un traumatisme ancien — et à celles qui veulent simplement se reconnecter à qui elles sont venues incarner.</p>
 
   <h2>Commencer</h2>
-  <p><a href="/offre-decouverte-gratuite">Offre découverte gratuite (1 heure)</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/deroulement-seance">Le déroulement détaillé d'une séance</a> · <a href="/blog">Articles sur la Kundalini</a>.</p>
+  <p><a href="/offre-decouverte-gratuite">Lecture de la colonne vertébrale offerte</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/deroulement-seance">Le déroulement détaillé d'une séance</a> · <a href="/blog">Articles sur la Kundalini</a>.</p>
 </main>
 ${commonFooter}`,
   },
@@ -290,7 +290,7 @@ ${commonFooter}`,
   },
   {
     path: "/accompagnement-burn-out-suisse-romande",
-    title: "Burn-out : retrouver son énergie — Suisse romande | 1h offerte",
+    title: "Burn-out : retrouver son énergie — Suisse romande | lecture offerte",
     description:
       "Accompagnement énergétique du burn-out en Suisse romande : activation Kundalini, libération émotionnelle, reconstruction énergétique. Bevaix (Neuchâtel), à distance.",
     canonical: `${BASE}/accompagnement-burn-out-suisse-romande`,
@@ -307,7 +307,7 @@ ${commonFooter}`,
   },
   {
     path: "/retrouver-energie-fatigue-chronique",
-    title: "Fatigue chronique : et si l'énergie ne circulait plus ? | 1h offerte",
+    title: "Fatigue chronique : et si l'énergie ne circulait plus ? | lecture offerte",
     description:
       "Fatigue chronique : accompagnement énergétique par l'activation Kundalini pour relancer la circulation vitale et retrouver l'élan. Bevaix (Neuchâtel), à distance.",
     canonical: `${BASE}/retrouver-energie-fatigue-chronique`,
@@ -322,7 +322,7 @@ ${commonFooter}`,
   },
   {
     path: "/apaiser-anxiete-angoisses",
-    title: "Anxiété & angoisses : apaiser le corps | Suisse romande, 1h offerte",
+    title: "Anxiété & angoisses : apaiser le corps | Suisse romande, lecture offerte",
     description:
       "Accompagnement énergétique de l'anxiété et des angoisses : activation Kundalini, ancrage, harmonisation. Bevaix (Neuchâtel), Suisse romande, à distance.",
     canonical: `${BASE}/apaiser-anxiete-angoisses`,
@@ -337,7 +337,7 @@ ${commonFooter}`,
   },
   {
     path: "/retrouver-elan-baisse-de-moral",
-    title: "Baisse de moral : retrouver l'élan | Suisse romande, 1h offerte",
+    title: "Baisse de moral : retrouver l'élan | Suisse romande, lecture offerte",
     description:
       "Retrouver l'élan de vie face à la baisse de moral et à la démotivation. Activation Kundalini, soins énergétiques. Bevaix (Neuchâtel), Suisse romande.",
     canonical: `${BASE}/retrouver-elan-baisse-de-moral`,
@@ -360,8 +360,8 @@ ${commonFooter}`,
     ] as const
   ).map(([slug, canton, villes]) => ({
     path: `/soins-energetiques-canton-${slug}`,
-    title: `Soins Énergétiques ${canton} — Kundalini & Chamanisme | 1h offerte`,
-    description: `Soins énergétiques, activation Kundalini et soins chamaniques pour le canton de ${canton} (${villes}). Première heure découverte offerte, à distance ou en présentiel à Bevaix (NE). Prix libre. ★ 4,9/5 sur Google.`,
+    title: `Soins Énergétiques ${canton} — Kundalini & Chamanisme | lecture offerte`,
+    description: `Soins énergétiques, activation Kundalini et soins chamaniques pour le canton de ${canton} (${villes}). Lecture de la colonne vertébrale et entretien de 30 min offerts, à distance ou en présentiel à Bevaix (NE). Prix libre. ★ 4,9/5 sur Google.`,
     canonical: `${BASE}/soins-energetiques-canton-${slug}`,
     content: `
 ${commonNav}
@@ -381,9 +381,9 @@ ${commonFooter}`,
   })),
   {
     path: "/soins-energetiques-jura-bernois",
-    title: "Soins Énergétiques Jura Bernois & Bienne — Kundalini | 1h offerte",
+    title: "Soins Énergétiques Jura Bernois & Bienne — Kundalini | lecture offerte",
     description:
-      "Soins énergétiques, activation Kundalini et soins chamaniques pour le Jura bernois et Berne francophone (Moutier, Saint-Imier, Tavannes, Bienne). Première heure offerte, à distance ou à Bevaix (NE). Prix libre.",
+      "Soins énergétiques, activation Kundalini et soins chamaniques pour le Jura bernois et Berne francophone (Moutier, Saint-Imier, Tavannes, Bienne). Lecture de la colonne vertébrale offerte, à distance ou à Bevaix (NE). Prix libre.",
     canonical: `${BASE}/soins-energetiques-jura-bernois`,
     content: `
 ${commonNav}
@@ -396,17 +396,17 @@ ${commonFooter}`,
   },
   {
     path: "/reiki-neuchatel",
-    title: "Reiki à Neuchâtel — Séance douce à Bevaix | 1h offerte, prix libre",
-    description: "Séance de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel : apaiser le stress, la fatigue et le mental. Première heure découverte offerte. Prix libre, présentiel ou à distance.",
+    title: "Reiki à Neuchâtel — Séance douce à Bevaix | Lecture offerte, don libre",
+    description: "Séance de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel : apaiser le stress, la fatigue et le mental. Lecture de la colonne vertébrale et entretien de 30 min offerts. Prix libre, présentiel ou à distance.",
     canonical: `${BASE}/reiki-neuchatel`,
     content: `${commonNav}<main><h1>Reiki à Neuchâtel — Un soin énergétique doux pour retrouver l'harmonie</h1><p>Séances de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel, avec Matyas Challandes. Reiki traditionnel enrichi de la lignée Kundalini pour dénouer les blocages profonds, apaiser le système nerveux et relancer la circulation énergétique.</p><p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/offres">Voir les offres</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/therapeute-neuchatel",
-    title: "Thérapeute à Neuchâtel — Soins énergétiques & chamanisme | 1h offerte",
-    description: "Tu cherches un thérapeute à Neuchâtel ? Matyas Challandes, guérisseur et chamane à Bevaix : activation Kundalini, soins chamaniques, kinésiologie. Première heure découverte offerte, prix libre.",
+    title: "Thérapeute à Neuchâtel — Soins énergétiques & chamanisme | lecture offerte",
+    description: "Tu cherches un thérapeute à Neuchâtel ? Matyas Challandes, guérisseur et chamane à Bevaix : activation Kundalini, soins chamaniques, kinésiologie. Lecture de la colonne vertébrale et entretien de 30 min offerts, prix libre.",
     canonical: `${BASE}/therapeute-neuchatel`,
-    content: `${commonNav}<main><h1>Thérapeute à Neuchâtel — Un accompagnement qui va à la racine</h1><p>Matyas Challandes, guérisseur et chamane à Bevaix, à 15 minutes de Neuchâtel. Chamanisme, activation Kundalini et kinésiologie pour détecter et libérer les blocages à la racine. Première heure découverte offerte, prix libre, présentiel ou à distance.</p><p><a href="/offre-decouverte-gratuite">Heure découverte offerte</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/carnet-de-preparation">Carnet de préparation</a>.</p></main>${commonFooter}`,
+    content: `${commonNav}<main><h1>Thérapeute à Neuchâtel — Un accompagnement qui va à la racine</h1><p>Matyas Challandes, guérisseur et chamane à Bevaix, à 15 minutes de Neuchâtel. Chamanisme, activation Kundalini et kinésiologie pour détecter et libérer les blocages à la racine. Lecture de la colonne vertébrale et entretien de 30 min offerts, prix libre, présentiel ou à distance.</p><p><a href="/offre-decouverte-gratuite">Heure découverte offerte</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/carnet-de-preparation">Carnet de préparation</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/lahochi-neuchatel",
@@ -460,7 +460,7 @@ ${commonFooter}`,
   {
     path: "/seances-a-distance-suisse-romande",
     title: "Séances à distance en Suisse romande | Karmaequilego",
-    description: "Activation Kundalini et soin chamanique à distance, en visio ou par téléphone, partout en Suisse romande. Prix libre, 1re heure offerte.",
+    description: "Activation Kundalini et soin chamanique à distance, en visio ou par téléphone, partout en Suisse romande. Prix libre, lecture de colonne offerte.",
     canonical: `${BASE}/seances-a-distance-suisse-romande`,
     content: `${commonNav}<main><h1>Séances à distance en Suisse romande</h1><p>Activation Kundalini et soin énergétique chamanique en visioconférence ou par téléphone, pour Vaud, Genève, Fribourg, Valais, Jura, Jura bernois et Neuchâtel. Durée 1h30 à 2h, prix libre, première heure offerte. Matériel : téléphone ou ordinateur, écouteurs, endroit calme, de quoi t'allonger.</p><p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/acces-cabinet-bevaix">Venir au cabinet</a>.</p></main>${commonFooter}`,
   },

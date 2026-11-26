@@ -13,7 +13,7 @@ const CtaSection = () => {
           🎁 Offert · 30 minutes
         </p>
         <h2 className="font-heading text-4xl md:text-5xl font-light mb-6 text-foreground">
-          Réservez votre <span className="text-gradient-gold italic">appel découverte gratuit</span>
+          Réservez votre <span className="text-gradient-gold italic">entretien offert de 30 min</span>
         </h2>
         <div className="glow-line w-24 mx-auto mb-8" />
 
@@ -22,7 +22,7 @@ const CtaSection = () => {
         </p>
         <ul className="text-left max-w-xl mx-auto space-y-3 mb-8 font-body text-foreground/85">
           <li className="flex gap-3"><span className="text-primary">→</span> Découvrir ma technique et poser toutes vos questions.</li>
-          <li className="flex gap-3"><span className="text-primary">→</span> Ressentir concrètement l'énergie grâce à un mini-soin gratuit.</li>
+          <li className="flex gap-3"><span className="text-primary">→</span> Recevoir au préalable la lecture de ta colonne vertébrale et ses clés de guérison.</li>
           <li className="flex gap-3"><span className="text-primary">→</span> Identifier l'origine d'un blocage grâce au test énergétique.</li>
         </ul>
         <p className="font-body text-muted-foreground/70 text-sm mb-12">
@@ -33,7 +33,7 @@ const CtaSection = () => {
           onClick={() => setDialogOpen(true)}
           className="inline-block bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-12 py-5 rounded-sm hover:shadow-gold transition-all duration-500"
         >
-          Réserver mon appel découverte gratuit
+          Réserver mon entretien offert de 30 min
         </button>
       </div>
 

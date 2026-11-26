@@ -186,7 +186,7 @@ const DeroulementSeance = () => {
               to="/contact"
               className="border border-primary/50 text-foreground font-body font-semibold tracking-wider uppercase text-sm px-8 py-4 rounded-sm hover:bg-primary/10 transition-all duration-500"
             >
-              Appel découverte gratuit
+              Entretien offert de 30 min
             </Link>
           </div>
         </div>

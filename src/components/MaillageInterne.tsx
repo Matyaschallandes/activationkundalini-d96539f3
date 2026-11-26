@@ -20,8 +20,8 @@ const ALL: LinkItem[] = [
   },
   {
     to: "/offre-decouverte-gratuite",
-    label: "Réserver la découverte gratuite",
-    text: "Une heure offerte pour explorer votre situation et voir si mon approche vous correspond.",
+    label: "Demander la lecture offerte",
+    text: "Lecture de la colonne vertébrale et entretien de 30 minutes offerts pour voir si mon approche vous correspond.",
   },
   {
     to: "/deroulement-seance",

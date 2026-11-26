@@ -23,7 +23,7 @@ const DiscoveryOfferSection = () => {
     },
     {
       icon: "🌀",
-      title: "Séance de kinésiologie offerte",
+      title: "Kinésiologie (don libre)",
       desc: "Travail sur un objectif à atteindre, le futur ou le passé, les traumatismes, les douleurs, les blocages, le Brain Gym et les allergies. Je suis en première année de formation : c'est avant tout pour m'entraîner, mais la méthode reste très efficace. Si tu souhaites me remercier par un petit échange, c'est le bienvenu.",
     },
   ];
@@ -38,7 +38,7 @@ const DiscoveryOfferSection = () => {
         {/* Badge */}
         <div className="text-center mb-8">
           <span className="inline-block bg-primary/10 border border-primary/30 text-primary font-body text-xs tracking-[0.25em] uppercase px-6 py-2 rounded-sm animate-glow-pulse">
-            🎁 Séance découverte · Gratuite
+            🎁 Séances en don libre
           </span>
         </div>
 
@@ -49,7 +49,7 @@ const DiscoveryOfferSection = () => {
           Une séance pour conscientiser tes blessures, tes blocages — puis activer ton feu sacré.
         </p>
         <p className="font-body text-muted-foreground/80 text-center text-sm max-w-xl mx-auto mb-12 italic leading-relaxed">
-          Cette séance est gratuite. Cependant, en énergétique, un échange — même symbolique — favorise l'ancrage de la transformation. Si tu le souhaites, tu es libre de contribuer au montant qui te semble juste.
+          Les séances sont en don libre. En énergétique, un échange — même symbolique — favorise l'ancrage de la transformation. Si tu le souhaites, tu es libre de contribuer au montant qui te semble juste.
         </p>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 items-center">

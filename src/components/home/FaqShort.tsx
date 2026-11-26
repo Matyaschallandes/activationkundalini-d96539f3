@@ -1,7 +1,7 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "Combien de temps dure une séance ?", a: "Compte environ 1h30 à 2h : un temps d'échange, l'exploration des blocages, puis le soin énergétique et/ou l'activation Kundalini. La première heure découverte est offerte." },
+  { q: "Combien de temps dure une séance ?", a: "Compte environ 1h30 à 2h : un temps d'échange, l'exploration des blocages, puis le soin énergétique et/ou l'activation Kundalini. La lecture de ta colonne vertébrale et un entretien de 30 min sont offerts. Soin complet de 2h : 120 CHF." },
   { q: "Comment fonctionne le prix libre ?", a: "Tu donnes ce qui te semble juste selon tes moyens. Des prix de référence sont indiqués sur la page Offres, mais l'argent ne doit jamais être un obstacle." },
   { q: "En présentiel ou à distance ?", a: "Les deux. Je te reçois au cabinet à Bevaix (Neuchâtel) ou à distance, en visioconférence ou par téléphone, partout en Suisse romande." },
   { q: "Combien de séances faut-il ?", a: "Souvent 1 à 3 séances suffisent pour sentir un changement, mais chaque personne est différente. On en parle ensemble, sans engagement." },

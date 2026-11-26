@@ -74,7 +74,7 @@ const BlocagesSection = () => (
           to="/offre-decouverte-gratuite"
           className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-8 py-4 rounded-sm hover:shadow-gold transition-all duration-500"
         >
-          Faire le point gratuitement <ArrowRight className="w-4 h-4" />
+          Demander ma lecture offerte <ArrowRight className="w-4 h-4" />
         </Link>
       </div>
     </div>

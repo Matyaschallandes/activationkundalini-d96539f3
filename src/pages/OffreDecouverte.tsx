@@ -17,10 +17,10 @@ import { CARNET_PATH, KOALENDAR_URL, HUMAN_DESIGN_URL } from "@/lib/links";
 
 const PHONE_DISPLAY = "+41 76 244 55 52";
 const WHATSAPP_URL = `https://wa.me/41762445552?text=${encodeURIComponent(
-  "Bonjour Matyas, je souhaite profiter de l'offre découverte gratuite (visio, 1 heure)."
+  "Bonjour Matyas, je souhaite recevoir la lecture offerte de ma colonne vertébrale et un entretien de 30 minutes."
 )}`;
 const EMAIL = "matyas.challandes@gmail.com";
-const EMAIL_URL = `mailto:${EMAIL}?subject=${encodeURIComponent("Offre découverte gratuite")}`;
+const EMAIL_URL = `mailto:${EMAIL}?subject=${encodeURIComponent("Lecture offerte de la colonne vertébrale")}`;
 
 const originesBlocage = [
   { icon: "🔮", title: "Vie antérieure", desc: "Une mémoire issue d'une incarnation passée qui continue d'influencer votre présent." },
@@ -85,11 +85,11 @@ const pourQui = [
 ];
 
 const timeline = [
-  { n: "1", title: "Je découvre", desc: "Je découvre l'offre gratuite." },
+  { n: "1", title: "Je découvre", desc: "Je demande la lecture offerte de ma colonne vertébrale." },
   { n: "2", title: "Je remplis", desc: <>Je remplis mon <Link to={CARNET_PATH} className="text-primary underline underline-offset-4 hover:text-primary/80">carnet de préparation</Link> de 20 questions directement en ligne.</> },
-  { n: "3", title: "Nous explorons", desc: "Nous faisons ensemble l'exploration énergétique en visioconférence." },
+  { n: "3", title: "Je reçois", desc: "Je reçois au préalable la lecture de ma colonne vertébrale, ses clés de guérison et la détection d'éventuelles dissociations ou pertes d'âme." },
   { n: "4", title: "Je comprends", desc: <>J'approfondis avec ma <a href={HUMAN_DESIGN_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">lecture d'âme</a> Human Design.</> },
-  { n: "5", title: "Je libère", desc: "La séance se termine par un mini-soin énergétique de 15 minutes." },
+  { n: "5", title: "Nous échangeons", desc: "Un entretien de 30 minutes maximum pour parler de ma lecture et de la suite possible." },
 ];
 
 const scrollToContact = () => {
@@ -100,10 +100,10 @@ const OffreDecouverte = () => {
   return (
     <Layout>
       <Seo
-        title="Offre découverte gratuite — Séance en visio de 1h | Karmaequilego"
-        description="Une première exploration personnalisée gratuite d'environ 1 heure en visioconférence : carnet de préparation, exploration énergétique, lecture d'âme Human Design et mini-soin de 15 minutes."
+        title="Lecture de la colonne vertébrale offerte + entretien 30 min | Karmaequilego"
+        description="Offert : lecture de ta colonne vertébrale avec ses clés de guérison, détection d'éventuelles dissociations ou pertes d'âme, et entretien de 30 minutes. Autres séances en don libre, soin complet 2h : 120 CHF."
         path="/offre-decouverte-gratuite"
-        keywords="offre découverte gratuite, séance énergétique gratuite en ligne, exploration énergétique visio, lecture d'âme gratuite"
+        keywords="lecture colonne vertébrale, clés de guérison, perte d'âme, recouvrement d'âme, entretien offert"
       />
 
       {/* 1. HERO */}
@@ -112,7 +112,7 @@ const OffreDecouverte = () => {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] max-w-full rounded-full bg-primary/10 blur-[140px] animate-glow-pulse" />
         <div className="relative z-10 container mx-auto px-6 max-w-4xl text-center">
           <span className="inline-block bg-primary/10 border border-primary/30 text-primary font-body text-xs tracking-[0.25em] uppercase px-6 py-2 rounded-sm mb-8">
-            ✨ Offre découverte gratuite
+            ✨ Offert : lecture de la colonne vertébrale
           </span>
           <h1 className="font-heading text-3xl md:text-5xl lg:text-6xl font-light leading-tight text-foreground mb-6 animate-fade-in-up">
             Et si vous preniez enfin le temps de{" "}
@@ -120,18 +120,18 @@ const OffreDecouverte = () => {
           </h1>
           <div className="glow-line w-24 mx-auto mb-8" />
           <p className="font-body text-muted-foreground text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-8">
-            Une première exploration personnalisée d'environ 1 heure, entièrement en visioconférence,
-            pour mieux comprendre vos mécanismes, identifier vos principaux blocages et découvrir de
-            premières clés pour avancer.
+            Je vous transmets au préalable la lecture de votre colonne vertébrale avec ses clés de guérison,
+            et je détecte d'éventuelles dissociations ou pertes d'âme à réintégrer. Puis nous échangeons
+            lors d'un entretien de 30 minutes maximum.
           </p>
           <p className="font-body text-sm tracking-[0.2em] uppercase text-primary mb-10">
-            💜 100 % gratuit · en visio · sans engagement
+            💜 Offert · entretien de 30 min · sans engagement
           </p>
           <button
             onClick={scrollToContact}
             className="bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-10 py-5 rounded-sm hover:shadow-gold transition-all duration-500 w-full sm:w-auto"
           >
-            Je veux profiter de l'offre gratuite
+            Je demande ma lecture offerte
           </button>
 
           {/* Liens rapides */}
@@ -362,27 +362,23 @@ const OffreDecouverte = () => {
             className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-10 py-4 rounded-sm hover:shadow-gold transition-all duration-500"
           >
             <Sparkles className="w-4 h-4" />
-            Découvrir ma lecture d'âme gratuite
+            Découvrir ma lecture d'âme
           </a>
         </div>
       </section>
 
-      {/* 7. MINI-SOIN */}
+      {/* 7. APRÈS L'ENTRETIEN */}
       <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-6 max-w-3xl text-center">
           <h2 className="font-heading text-3xl md:text-4xl font-light text-foreground mb-6">
-            🌿 Pour terminer : un <span className="text-gradient-gold italic">mini-soin de 15 minutes</span>
+            🌿 Et après ? <span className="text-gradient-gold italic">Les séances en don libre</span>
           </h2>
           <div className="glow-line w-20 mx-auto mb-8" />
-          <p className="font-body text-muted-foreground leading-relaxed mb-8">
-            La séance se termine par un mini-soin énergétique de 15 minutes, destiné à accompagner la
-            libération et l'harmonisation des énergies après l'exploration.
+          <p className="font-body text-muted-foreground leading-relaxed mb-4">
+            L'entretien offert ne comprend pas de soin. Toutes les autres séances sont en don libre et durent environ 2 heures.
           </p>
-          <p className="font-heading text-2xl md:text-3xl text-gradient-gold italic mb-3">
-            15 minutes de soin énergétique
-          </p>
-          <p className="font-body text-sm text-muted-foreground">
-            Le soin est intégré à la séance et réalisé en visioconférence.
+          <p className="font-body text-muted-foreground leading-relaxed">
+            Le <Link to="/offres" className="text-primary underline underline-offset-4">soin complet de 2h est à 120 CHF</Link> : chamanisme, kinésiologie, massage du ventre (hara), libération du psoas, acupression, méridiens, tête et mâchoire, reboutement, énergétique et activation Kundalini.
           </p>
         </div>
       </section>
@@ -497,7 +493,7 @@ const OffreDecouverte = () => {
             <h2 className="font-heading text-3xl md:text-4xl text-foreground mb-4">
               💫 Votre <span className="text-gradient-gold italic">offre découverte</span>
             </h2>
-            <p className="font-body text-muted-foreground mb-8">1 heure environ en visioconférence</p>
+            <p className="font-body text-muted-foreground mb-8">Lecture transmise au préalable + entretien de 30 minutes</p>
             <ul className="text-left max-w-md mx-auto space-y-3 font-body text-foreground/85 mb-10">
               <li>📖 <Link to={CARNET_PATH} className="text-primary underline underline-offset-4 hover:text-primary/80">Carnet de préparation</Link> de 20 questions</li>
               <li>🔎 Exploration énergétique personnalisée</li>
@@ -506,10 +502,12 @@ const OffreDecouverte = () => {
               <li className="pl-6 text-sm text-muted-foreground">💭 Émotion</li>
               <li className="pl-6 text-sm text-muted-foreground">💔 Blessure</li>
               <li>🧬 <a href={HUMAN_DESIGN_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">Lecture d'âme</a> Human Design de 60 pages</li>
-              <li>🌿 Mini-soin énergétique de 15 minutes</li>
+              <li>🦴 Lecture de la colonne vertébrale et clés de guérison</li>
+              <li>🌀 Détection d'éventuelles dissociations ou pertes d'âme</li>
+              <li>💬 Entretien de 30 minutes maximum</li>
             </ul>
             <p className="font-heading text-2xl md:text-4xl text-gradient-gold italic">
-              100 % gratuit — sans engagement
+              Offert — sans engagement
             </p>
           </div>
         </div>
@@ -573,7 +571,7 @@ const OffreDecouverte = () => {
                 width="100%"
                 height="700"
                 frameBorder="0"
-                title="Calendrier de réservation — offre découverte gratuite"
+                title="Calendrier de réservation — lecture offerte"
                 className="w-full"
               />
             </div>

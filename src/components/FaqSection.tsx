@@ -2,8 +2,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
-    q: "En quoi consiste l'appel découverte gratuit de 30 minutes ?",
-    a: "C'est un entretien offert pour découvrir ma technique, ressentir concrètement l'énergie grâce à un mini-soin gratuit, et identifier ensemble l'origine d'un blocage grâce au test énergétique. Sans engagement.",
+    q: "En quoi consiste l'entretien offert de 30 minutes ?",
+    a: "C'est un entretien offert pour découvrir ma technique, ressentir concrètement l'énergie et identifier ensemble l'origine d'un blocage grâce au test énergétique. Sans engagement.",
   },
   {
     q: "Puis-je bénéficier d'un accompagnement en cas de burn-out ou de fatigue chronique ?",

@@ -16,13 +16,13 @@ const DiscoverySection = () => {
 
       <div className="relative z-10 container mx-auto px-6 max-w-4xl">
         <p className="text-primary font-body tracking-[0.3em] uppercase text-xs text-center mb-4">
-          Découverte gratuite · 1 heure · visio
+          Offert · lecture de la colonne · entretien 30 min
         </p>
         <h2 className="font-heading text-3xl md:text-5xl font-light text-center mb-6 text-foreground">
           Et si une seule rencontre permettait déjà d'<span className="text-gradient-gold italic">y voir plus clair</span> ?
         </h2>
         <p className="font-body text-center text-foreground/85 text-lg leading-relaxed max-w-2xl mx-auto mb-16">
-          Je vous propose une première rencontre gratuite d'une heure pour explorer ensemble ce qui
+          Je vous offre la lecture de votre colonne vertébrale et un entretien de 30 minutes pour explorer ensemble ce qui
           se joue derrière vos blocages.
         </p>
 

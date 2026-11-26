@@ -32,7 +32,7 @@ const HowItWorks = () => (
           to="/offre-decouverte-gratuite"
           className="inline-block bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-9 py-4 rounded-sm hover:shadow-gold transition-all duration-500"
         >
-          Réserver ma découverte gratuite
+          Demander ma lecture offerte
         </Link>
       </div>
     </div>

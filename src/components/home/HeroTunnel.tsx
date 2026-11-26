@@ -41,20 +41,19 @@ const HeroTunnel = () => {
 
             <div className="border border-primary/30 bg-card/80 backdrop-blur-sm rounded-sm p-6 md:p-8 mb-8 text-left">
               <p className="font-body font-semibold tracking-[0.25em] uppercase text-xs text-primary mb-3">
-                Découverte gratuite
+                Offert · lecture de la colonne vertébrale
               </p>
               <p className="font-body text-foreground/90 text-base md:text-lg leading-relaxed mb-4">
-                1 heure pour faire le point sur ce que tu vis, comprendre tes principaux
-                blocages et repartir avec une première clé de compréhension.
+                Je te transmets au préalable la <strong>lecture de ta colonne vertébrale</strong> avec ses clés de guérison,
+                et je détecte d'éventuelles <strong>dissociations ou pertes d'âme</strong> à réintégrer.
               </p>
               <p className="font-body text-foreground/85 text-sm md:text-base leading-relaxed mb-5">
-                La séance se termine par un <strong>soin énergétique chamanique</strong> et/ou une{" "}
-                <strong>activation Kundalini de 15 minutes</strong>, pour découvrir concrètement
-                l'énergie et ressentir son effet.
+                Puis on échange lors d'un <strong>entretien de 30 minutes</strong>. Toutes les autres séances sont en
+                <strong> don libre</strong> ; le <strong>soin complet de 2h est à 120 CHF</strong>.
               </p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2 font-body text-sm text-foreground/75">
-                <li className="flex items-center gap-1.5"><Gift className="w-4 h-4 text-primary" /> Gratuit</li>
-                <li className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-primary" /> 1 heure</li>
+                <li className="flex items-center gap-1.5"><Gift className="w-4 h-4 text-primary" /> Offert</li>
+                <li className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-primary" /> Entretien 30 min</li>
                 <li className="flex items-center gap-1.5"><Video className="w-4 h-4 text-primary" /> En visioconférence</li>
                 <li className="flex items-center gap-1.5"><span className="text-primary">✦</span> Sans engagement</li>
               </ul>
@@ -133,7 +132,7 @@ const HeroTunnel = () => {
                 rel="noopener noreferrer"
                 className="bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-9 py-5 rounded-sm text-center hover:shadow-gold transition-all duration-500"
               >
-                Réserver ma découverte gratuite
+                Réserver mon entretien de 30 min
               </a>
               <button
                 onClick={() => setDialogOpen(true)}

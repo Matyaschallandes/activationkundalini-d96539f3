@@ -81,7 +81,7 @@ const Navbar = () => {
             to="/offre-decouverte-gratuite"
             className="bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-xs px-5 py-3 rounded-sm hover:shadow-gold transition-all duration-300"
           >
-            Découverte gratuite
+            Lecture offerte
           </Link>
         </div>
 
@@ -194,7 +194,7 @@ const Navbar = () => {
                 onClick={() => setMobileOpen(false)}
                 className="inline-block bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-xs px-6 py-3 rounded-sm"
               >
-                Découverte gratuite
+                Lecture offerte
               </Link>
             </li>
             <li>

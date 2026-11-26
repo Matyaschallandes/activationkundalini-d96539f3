@@ -246,9 +246,36 @@ const OffersSection = () => {
           Choisis ton <span className="text-gradient-gold italic">niveau d'engagement</span>
         </h2>
         <p className="font-body text-muted-foreground/80 text-center text-sm max-w-2xl mx-auto mb-6 italic leading-relaxed">
-          Toutes les offres sont à prix indicatif, sous forme de dons. L'argent ne doit jamais être un frein à ta transformation — si tu traverses une période difficile, on en discute et on trouve une solution ensemble. En énergétique, un échange — même symbolique — est essentiel pour que le travail porte ses fruits.
+          Hormis le soin complet de 2h à 120 CHF, toutes les offres sont en don libre, avec un prix indicatif. L'argent ne doit jamais être un frein à ta transformation — si tu traverses une période difficile, on en discute et on trouve une solution ensemble. En énergétique, un échange — même symbolique — est essentiel pour que le travail porte ses fruits.
         </p>
-        <div className="glow-line w-24 mx-auto mb-16" />
+        <div className="glow-line w-24 mx-auto mb-12" />
+
+        <div className="grid gap-6 lg:grid-cols-3 mb-16">
+          <div className="rounded-sm border border-primary/40 bg-card p-8">
+            <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">Offert</p>
+            <h3 className="font-heading text-2xl text-foreground mb-3">Lecture de la colonne vertébrale</h3>
+            <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
+              Je te transmets au préalable la lecture de ta colonne vertébrale avec ses clés de guérison, et je détecte d'éventuelles dissociations ou pertes d'âme à réintégrer.
+            </p>
+            <p className="font-body text-sm text-foreground/75 mb-6">Comprend un entretien de 30 minutes maximum (sans soin).</p>
+            <a href="/offre-decouverte-gratuite" className="inline-flex rounded-full bg-gradient-gold px-5 py-2.5 font-body text-sm font-semibold text-primary-foreground">Demander ma lecture offerte</a>
+          </div>
+          <div className="rounded-sm border border-primary bg-card p-8 shadow-gold ring-1 ring-primary/30 lg:col-span-2">
+            <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">Soin complet · environ 2h</p>
+            <h3 className="font-heading text-3xl text-foreground mb-1">Le soin complet</h3>
+            <p className="mb-4"><span className="font-heading text-5xl text-gradient-gold">120</span><span className="ml-2 font-body text-sm text-muted-foreground">CHF</span></p>
+            <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
+              Un soin qui réunit chamanisme, kinésiologie, massage du ventre (le hara, où sont stockées beaucoup de nos émotions), libération du psoas et de différents points du corps, acupression, massage des méridiens, de la tête et de la mâchoire, méthodes de reboutement, énergétique et activation de la Kundalini.
+            </p>
+            <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
+              On peut aller explorer n'importe quelle date où il y a eu un traumatisme, comprendre le message profond et le libérer pour que l'énergie se remette à circuler. Ce soin est particulièrement conseillé si tu traverses des douleurs, un burn-out, un manque de sens, de la fatigue ou une baisse de moral.
+            </p>
+            <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
+              Il est aussi possible de faire uniquement du massage, dont le massage du ventre. Toutes les séances durent environ 2 heures ; les autres séances sont en don libre.
+            </p>
+            <p className="font-body text-xs text-muted-foreground">Accompagnement de bien-être : il ne remplace pas un suivi médical ou psychologique.</p>
+          </div>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {offers.map((offer: any, i) => (

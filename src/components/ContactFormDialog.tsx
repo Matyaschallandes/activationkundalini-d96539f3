@@ -77,10 +77,10 @@ const ContactFormDialog = ({ open, onOpenChange, offerName }: ContactFormDialogP
       <DialogContent className="sm:max-w-lg bg-card border-border">
         <DialogHeader>
           <DialogTitle className="font-heading text-2xl text-foreground">
-            {offerName ? `Réserver — ${offerName}` : "Réserver mon appel découverte gratuit (30 min)"}
+            {offerName ? `Réserver — ${offerName}` : "Réserver mon entretien offert de 30 min (30 min)"}
           </DialogTitle>
           <DialogDescription className="font-body text-muted-foreground">
-            Un entretien offert de 30 minutes pour découvrir ma technique, ressentir l'énergie avec un mini-soin gratuit, et identifier ensemble l'origine de vos blocages grâce au test énergétique.
+            Un entretien offert de 30 minutes pour découvrir ma technique, et identifier ensemble l'origine de vos blocages grâce au test énergétique.
           </DialogDescription>
         </DialogHeader>
 

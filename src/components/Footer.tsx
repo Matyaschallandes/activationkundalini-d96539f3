@@ -37,7 +37,7 @@ const Footer = () => {
             Explorer le site
           </p>
           <ul className="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
-            <li><Link to="/offre-decouverte-gratuite" className="text-foreground/60 hover:text-primary transition-colors">Découverte gratuite</Link></li>
+            <li><Link to="/offre-decouverte-gratuite" className="text-foreground/60 hover:text-primary transition-colors">Lecture offerte</Link></li>
             <li><Link to="/la-kundalini" className="text-foreground/60 hover:text-primary transition-colors">La Kundalini</Link></li>
             <li><Link to="/offres" className="text-foreground/60 hover:text-primary transition-colors">Offres</Link></li>
             <li><Link to="/mon-histoire" className="text-foreground/60 hover:text-primary transition-colors">Mon histoire</Link></li>

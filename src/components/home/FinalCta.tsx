@@ -21,7 +21,7 @@ const FinalCta = () => (
           to="/offre-decouverte-gratuite"
           className="bg-gradient-gold text-primary-foreground font-body font-semibold tracking-wider uppercase text-sm px-10 py-5 rounded-sm hover:shadow-gold transition-all duration-500"
         >
-          Je réserve ma découverte gratuite
+          Je demande ma lecture offerte
         </Link>
         <a
           href="tel:+41762445552"
