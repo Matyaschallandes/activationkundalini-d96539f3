@@ -1,10 +1,10 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "Combien de temps dure une séance ?", a: "Compte environ 1h30 à 2h : un temps d'échange, l'exploration des blocages, puis le soin énergétique et/ou l'activation Kundalini. La lecture de ta colonne vertébrale et un entretien de 30 min sont offerts. Soin complet de 2h : 120 CHF." },
-  { q: "Comment fonctionne le prix libre ?", a: "Tu donnes ce qui te semble juste selon tes moyens. Des prix de référence sont indiqués sur la page Offres, mais l'argent ne doit jamais être un obstacle." },
+  { q: "Combien de temps dure une séance ?", a: "La découverte gratuite dure environ 30 minutes : lecture de la colonne vertébrale et courte méditation de recouvrement d’âme. Une séance complète dure environ 2 heures et se fait au prix libre." },
+  { q: "Comment fonctionne le prix libre ?", a: "Toutes les autres séances sont payantes au prix libre : tu choisis ta contribution selon tes moyens, y compris pour le soin complet. Des prix de référence sont indiqués sur la page Offres, mais l'argent ne doit jamais être un obstacle." },
   { q: "En présentiel ou à distance ?", a: "Les deux. Je te reçois au cabinet à Bevaix (Neuchâtel) ou à distance, en visioconférence ou par téléphone, partout en Suisse romande." },
-  { q: "Combien de séances faut-il ?", a: "Souvent 1 à 3 séances suffisent pour sentir un changement, mais chaque personne est différente. On en parle ensemble, sans engagement." },
+  { q: "Combien de séances faut-il ?", a: "Le nombre de séances dépend de tes besoins et de ton ressenti. Aucun résultat n’est garanti. On en parle ensemble, sans engagement." },
   { q: "Qu'est-ce que ça ne remplace pas ?", a: "Les séances sont un accompagnement complémentaire. Elles ne remplacent pas un avis, un diagnostic ou un suivi médical ou psychologique, ni un traitement en cours." },
   { q: "Y a-t-il des contre-indications ?", a: "L'activation Kundalini n'est pas recommandée en cas de grossesse, d'épilepsie, de troubles bipolaires ou psychotiques, ou de prise de psychotropes puissants. En cas de doute, parles-en à ton médecin avant de réserver." },
 ];

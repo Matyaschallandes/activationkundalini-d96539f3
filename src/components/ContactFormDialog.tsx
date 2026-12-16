@@ -77,10 +77,10 @@ const ContactFormDialog = ({ open, onOpenChange, offerName }: ContactFormDialogP
       <DialogContent className="sm:max-w-lg bg-card border-border">
         <DialogHeader>
           <DialogTitle className="font-heading text-2xl text-foreground">
-            {offerName ? `Réserver — ${offerName}` : "Réserver mon entretien offert de 30 min (30 min)"}
+            {offerName ? `Réserver — ${offerName}` : "Demander ma découverte gratuite — environ 30 min"}
           </DialogTitle>
           <DialogDescription className="font-body text-muted-foreground">
-            Un entretien offert de 30 minutes pour découvrir ma technique, et identifier ensemble l'origine de vos blocages grâce au test énergétique.
+            La découverte gratuite associe une lecture de la colonne vertébrale à une courte méditation de recouvrement d’âme, pendant une rencontre d’environ 30 minutes. Toutes les autres séances sont payantes au prix libre.
           </DialogDescription>
         </DialogHeader>
 

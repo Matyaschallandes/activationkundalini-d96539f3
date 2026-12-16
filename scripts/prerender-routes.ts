@@ -6,6 +6,7 @@
  */
 
 import { cityPages } from "../src/data/cityPages";
+import { sessionOffer } from "../src/lib/sessionOffer";
 
 export type RouteSnapshot = {
   path: string;
@@ -73,49 +74,29 @@ export const routes: RouteSnapshot[] = [
     path: "/",
     title: "Guérisseur & Chamane à Neuchâtel | Activation Kundalini",
     description:
-      "Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Lecture de colonne offerte. ★ 4,9/5 sur Google",
+      "Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Découverte gratuite de 30 minutes : lecture de colonne et méditation. Séances au prix libre.",
     canonical: `${BASE}/`,
     content: `
 ${commonNav}
 <main>
-  <h1>Guérisseur Énergétique & Chamane en Suisse Romande — Activation Kundalini à Bevaix</h1>
-  <p>Matyas Challandes accompagne les personnes traversant burn-out, anxiété, fatigue chronique, baisse de moral, traumatismes ou quête de sens à travers l'activation Kundalini et les soins énergétiques et chamaniques. Séances en présentiel à Bevaix (Neuchâtel) et à distance dans toute la Suisse romande.</p>
-
-  <h2>Un accompagnement pour se reconstruire et se reconnecter à soi</h2>
-  <p>La Kundalini est cette force de vie profonde qui, une fois activée, relance la circulation énergétique, libère les mémoires bloquées et permet de retrouver clarté, ancrage et vitalité. Le travail se déroule en 1 à 3 séances d'alchimie respiratoire personnalisée, selon votre rythme.</p>
-
-  <h2>Prestations disponibles</h2>
-  <ul>
-    <li><a href="/la-kundalini">Activation Kundalini</a> — éveil énergétique, harmonisation des chakras, libération karmique</li>
-    <li><a href="/lecture-ame">Lecture d'âme</a> — guidance intuitive et clarification du chemin de vie</li>
-    <li><a href="/cercle-de-guerison">Cercle de guérison</a> — soins collectifs, énergie de groupe</li>
-    <li><a href="/offres">Toutes les offres</a> — séances individuelles, forfaits, prix libre</li>
-  </ul>
-
-  <h2>Accompagnements spécifiques</h2>
-  <ul>
-    <li><a href="/accompagnement-burn-out-suisse-romande">Burn-out & épuisement</a></li>
-    <li><a href="/retrouver-energie-fatigue-chronique">Fatigue chronique</a></li>
-    <li><a href="/apaiser-anxiete-angoisses">Anxiété & angoisses</a></li>
-    <li><a href="/retrouver-elan-baisse-de-moral">Baisse de moral & manque d'élan</a></li>
-  </ul>
-
-  <h2>Zones d'intervention en Suisse romande</h2>
-  <p>Séances énergétiques disponibles dans les cantons de :
-    <a href="/soins-energetiques-canton-vaud">Vaud</a>,
-    <a href="/soins-energetiques-canton-fribourg">Fribourg</a>,
-    <a href="/soins-energetiques-canton-geneve">Genève</a>,
-    <a href="/soins-energetiques-canton-valais">Valais</a>,
-    <a href="/soins-energetiques-canton-jura">Jura</a>,
-    <a href="/soins-energetiques-jura-bernois">Jura bernois & Berne francophone</a>,
-    et bien sûr le canton de Neuchâtel (Bevaix, La Grande Béroche).
-  </p>
-
-  <p>Tous les soins sont proposés en <strong>prix libre</strong> — l'argent n'est jamais un obstacle à la reconnexion à soi.</p>
-
-  <p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/contact">Nous contacter</a> · <a href="/a-propos">En savoir plus sur Matyas Challandes</a></p>
+  <h1>Activation Kundalini &amp; soins chamaniques à Bevaix</h1>
+  <p>Matyas Challandes — Karmaequilego. Un accompagnement à ton rythme pour favoriser la détente et la reconnexion à toi, à Bevaix (Neuchâtel) et à distance.</p>
+  <h2>Ta découverte gratuite · environ ${sessionOffer.discovery.durationMinutes} minutes</h2>
+  <p>Lecture symbolique de la colonne vertébrale avec ses clés de guérison émotionnelles et spirituelles, puis courte méditation de recouvrement d’âme. Sans engagement et sans diagnostic médical.</p>
+  <p><a href="/offre-decouverte-gratuite">Découvrir l’offre gratuite</a> · <a href="https://wa.me/41762445552">Contacter Matyas</a>.</p>
+  <h2>Les séances au prix libre</h2>
+  <p>Toutes les autres séances sont payantes au prix libre, y compris le soin complet d’environ ${sessionOffer.completeSession.durationMinutes / 60} heures. Les montants de référence sont indicatifs.</p>
+  <ul><li><a href="/la-kundalini">Activation Kundalini</a></li><li><a href="/chamanisme-neuchatel">Soins énergétiques chamaniques</a></li><li><a href="/massage-energetique-liberation-somatique">Massage des méridiens, acupression et libération somatique</a> : tête, mâchoire, ventre et psoas, selon ton confort.</li><li><a href="/kinesiologie-neuchatel">Kinésiologie (en formation, 1re année)</a></li></ul>
+  <p><a href="/offres">Toutes les offres</a> · <a href="/deroulement-seance">Déroulement d’une séance</a> · <a href="/contact">Prendre contact</a>.</p>
 </main>
 ${commonFooter}`,
+  },
+  {
+    path: "/offre-decouverte-gratuite",
+    title: "Découverte gratuite : lecture de colonne & méditation | Bevaix",
+    description: "Environ 30 minutes offertes avec Matyas : lecture de la colonne vertébrale et courte méditation de recouvrement d’âme. Autres séances au prix libre.",
+    canonical: `${BASE}/offre-decouverte-gratuite`,
+    content: `${commonNav}<main><h1>Lecture de la colonne vertébrale &amp; méditation de recouvrement d’âme</h1><p>Gratuit, environ ${sessionOffer.discovery.durationMinutes} minutes, sans engagement.</p><h2>Ce que comprend la découverte</h2><p>Lecture symbolique de la colonne avec ses clés de guérison émotionnelles et spirituelles, transmise au préalable à partir d’une photo récente de profil. Puis une courte méditation de recouvrement d’âme pour découvrir mon approche.</p><h2>Se reconnecter à soi</h2><p>Les thèmes de l’enfance, de la vie intra-utérine, de la conception ou d’avant la conception sont des pistes spirituelles, pas des faits diagnostiqués ni une méthode pour établir des souvenirs. Aucun résultat n’est garanti et cette découverte ne remplace pas un suivi médical ou psychologique.</p><h2>Et ensuite ?</h2><p>Toutes les autres séances sont payantes au prix libre, y compris le soin complet d’environ deux heures.</p><p><a href="https://wa.me/41762445552">Contacter Matyas et envoyer ma photo par WhatsApp</a> · <a href="mailto:matyas.challandes@gmail.com">Email : joindre ma photo et mon numéro de téléphone</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/carnet-de-preparation">Carnet de préparation</a> · <a href="/offres">Toutes les offres</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/la-kundalini",
@@ -177,6 +158,8 @@ ${commonNav}
 <main>
   <h1>Offres & Tarifs — Soins énergétiques en prix libre</h1>
   <p>Tous les soins sont proposés en prix libre (donation) avec des prix indicatifs de référence. L'argent n'est jamais un obstacle à la reconnexion à soi.</p>
+  <h2>Découverte gratuite</h2>
+  <p>Environ ${sessionOffer.discovery.durationMinutes} minutes : lecture symbolique de colonne et courte méditation de recouvrement d’âme. Les autres séances, y compris le soin complet d’environ deux heures, sont payantes au prix libre.</p>
   <h2>Séances principales</h2>
   <ul>
     <li><a href="/la-kundalini">Activation Kundalini</a> (1 à 3 séances)</li>
@@ -396,7 +379,7 @@ ${commonFooter}`,
   },
   {
     path: "/reiki-neuchatel",
-    title: "Reiki à Neuchâtel — Séance douce à Bevaix | Lecture offerte, don libre",
+    title: "Reiki à Neuchâtel — Séance douce à Bevaix | Lecture offerte, prix libre",
     description: "Séance de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel : apaiser le stress, la fatigue et le mental. Lecture de la colonne vertébrale et entretien de 30 min offerts. Prix libre, présentiel ou à distance.",
     canonical: `${BASE}/reiki-neuchatel`,
     content: `${commonNav}<main><h1>Reiki à Neuchâtel — Un soin énergétique doux pour retrouver l'harmonie</h1><p>Séances de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel, avec Matyas Challandes. Reiki traditionnel enrichi de la lignée Kundalini pour dénouer les blocages profonds, apaiser le système nerveux et relancer la circulation énergétique.</p><p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/offres">Voir les offres</a>.</p></main>${commonFooter}`,
@@ -406,7 +389,7 @@ ${commonFooter}`,
     title: "Thérapeute à Neuchâtel — Soins énergétiques & chamanisme | lecture offerte",
     description: "Tu cherches un thérapeute à Neuchâtel ? Matyas Challandes, guérisseur et chamane à Bevaix : activation Kundalini, soins chamaniques, kinésiologie. Lecture de la colonne vertébrale et entretien de 30 min offerts, prix libre.",
     canonical: `${BASE}/therapeute-neuchatel`,
-    content: `${commonNav}<main><h1>Thérapeute à Neuchâtel — Un accompagnement qui va à la racine</h1><p>Matyas Challandes, guérisseur et chamane à Bevaix, à 15 minutes de Neuchâtel. Chamanisme, activation Kundalini et kinésiologie pour détecter et libérer les blocages à la racine. Lecture de la colonne vertébrale et entretien de 30 min offerts, prix libre, présentiel ou à distance.</p><p><a href="/offre-decouverte-gratuite">Heure découverte offerte</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/carnet-de-preparation">Carnet de préparation</a>.</p></main>${commonFooter}`,
+    content: `${commonNav}<main><h1>Thérapeute à Neuchâtel — Un accompagnement qui va à la racine</h1><p>Matyas Challandes, guérisseur et chamane à Bevaix, à 15 minutes de Neuchâtel. Chamanisme, activation Kundalini et kinésiologie pour détecter et libérer les blocages à la racine. Lecture de la colonne vertébrale et entretien de 30 min offerts, prix libre, présentiel ou à distance.</p><p><a href="/offre-decouverte-gratuite">Découverte gratuite de 30 minutes</a> · <a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/carnet-de-preparation">Carnet de préparation</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/lahochi-neuchatel",
@@ -462,14 +445,14 @@ ${commonFooter}`,
     title: "Séances à distance en Suisse romande | Karmaequilego",
     description: "Activation Kundalini et soin chamanique à distance, en visio ou par téléphone, partout en Suisse romande. Prix libre, lecture de colonne offerte.",
     canonical: `${BASE}/seances-a-distance-suisse-romande`,
-    content: `${commonNav}<main><h1>Séances à distance en Suisse romande</h1><p>Activation Kundalini et soin énergétique chamanique en visioconférence ou par téléphone, pour Vaud, Genève, Fribourg, Valais, Jura, Jura bernois et Neuchâtel. Durée 1h30 à 2h, prix libre, première heure offerte. Matériel : téléphone ou ordinateur, écouteurs, endroit calme, de quoi t'allonger.</p><p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/acces-cabinet-bevaix">Venir au cabinet</a>.</p></main>${commonFooter}`,
+    content: `${commonNav}<main><h1>Séances à distance en Suisse romande</h1><p>Activation Kundalini et soin énergétique chamanique en visioconférence ou par téléphone, pour Vaud, Genève, Fribourg, Valais, Jura, Jura bernois et Neuchâtel. Durée 1h30 à 2h, prix libre ; découverte gratuite d’environ 30 minutes avec lecture de colonne et courte méditation de recouvrement d’âme. Matériel : téléphone ou ordinateur, écouteurs, endroit calme, de quoi t'allonger.</p><p><a href="/rendez-vous">Prendre rendez-vous</a> · <a href="/acces-cabinet-bevaix">Venir au cabinet</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/massage-energetique-liberation-somatique",
     title: "Massage énergétique & libération somatique | Bevaix",
     description: "Massage énergétique et libération somatique à Bevaix (Neuchâtel) : le toucher et l'écoute du corps pour relâcher les tensions. Prix libre.",
     canonical: `${BASE}/massage-energetique-liberation-somatique`,
-    content: `${commonNav}<main><h1>Massage énergétique et libération somatique</h1><h2>Libérer les tensions, retrouver de l'espace dans son corps</h2><p>Une approche corporelle personnalisée qui associe différentes techniques de toucher et de pression à un accompagnement énergétique.</p><h2>Un travail précis, à l'écoute du corps</h2><p>Points trigger, points neurovasculaires et neurolymphatiques, fascias, méridiens et psoas. Le massage peut concerner la tête, le crâne, les pieds, le cou, les épaules, le ventre, le hara, les bras et les jambes.</p><p>Cette approche peut être combinée aux <a href="/chamanisme-neuchatel">soins énergétiques chamaniques</a> et à l'<a href="/la-kundalini">activation Kundalini</a>.</p><h2>Un espace pour accueillir ce qui se présente</h2><p>L'objectif est de favoriser la détente, d'aider le corps à relâcher certaines tensions et d'accueillir les sensations et les émotions. Chaque séance est adaptée à ton ressenti, à tes besoins et à tes limites, à ton rythme. Au cabinet à Bevaix, prix libre. Accompagnement de bien-être complémentaire, sans remplacement d'un suivi médical, psychologique ou de physiothérapie.</p><h2>Envie de découvrir cette approche ?</h2><p>Contacte-moi pour échanger sur tes besoins et convenir d'une séance. Matyas Challandes — Karmaequilego. <a href="tel:+41762445552">+41 76 244 55 52</a> · <a href="https://wa.me/41762445552">WhatsApp</a> · <a href="/rendez-vous">Prendre rendez-vous</a>.</p></main>${commonFooter}`,
+    content: `${commonNav}<main><h1>Massage énergétique et libération somatique</h1><h2>Libérer les tensions, retrouver de l'espace dans son corps</h2><p>Une approche corporelle personnalisée qui associe différentes techniques de toucher et de pression à un accompagnement énergétique.</p><h2>Un travail précis, à l'écoute du corps</h2><p>Points trigger, points neurovasculaires et neurolymphatiques, fascias, méridiens et psoas. Massage des méridiens et pressions adaptées sur les points d’acupression : tête, crâne, mâchoire, ventre (hara), psoas, pieds, cou, épaules, bras et jambes. Pour favoriser la détente et accueillir les émotions. Séance payante au prix libre, environ deux heures.</p><p>Cette approche peut être combinée aux <a href="/chamanisme-neuchatel">soins énergétiques chamaniques</a> et à l'<a href="/la-kundalini">activation Kundalini</a>.</p><h2>Un espace pour accueillir ce qui se présente</h2><p>L'objectif est de favoriser la détente, d'aider le corps à relâcher certaines tensions et d'accueillir les sensations et les émotions. Chaque séance est adaptée à ton ressenti, à tes besoins et à tes limites, à ton rythme. Au cabinet à Bevaix, prix libre. Accompagnement de bien-être complémentaire, sans remplacement d'un suivi médical, psychologique ou de physiothérapie.</p><h2>Envie de découvrir cette approche ?</h2><p>Contacte-moi pour échanger sur tes besoins et convenir d'une séance. Matyas Challandes — Karmaequilego. <a href="tel:+41762445552">+41 76 244 55 52</a> · <a href="https://wa.me/41762445552">WhatsApp</a> · <a href="/rendez-vous">Prendre rendez-vous</a>.</p></main>${commonFooter}`,
   },
   {
     path: "/acces-cabinet-bevaix",

@@ -19,10 +19,10 @@ const MassageEnergetique = () => (
     </p>
     <h2>Un travail précis, à l'écoute du corps</h2>
     <p>
-      Je travaille sur des points précis du corps : points trigger, points neurovasculaires, points neurolymphatiques, les fascias et les méridiens, ainsi que sur certaines zones comme le psoas. Le massage peut concerner la tête, le crâne, les pieds, le cou, les épaules, le ventre, le hara, les bras et les jambes.
+      Je travaille sur des points précis du corps : points trigger, points neurovasculaires, points neurolymphatiques, les fascias et les méridiens, ainsi que sur certaines zones comme le psoas. Le massage des méridiens et les pressions sur différents points d’acupression accompagnent la détente et l’accueil des émotions. Je travaille notamment sur la tête, le crâne, la mâchoire, le ventre (hara), le psoas, les pieds, le cou, les épaules, les bras et les jambes. La pression reste toujours adaptée à ton confort.
     </p>
     <p>
-      Cette approche peut être combinée à mes <Link to="/chamanisme-neuchatel">soins énergétiques chamaniques</Link> et à l'<Link to="/la-kundalini">activation Kundalini</Link> afin d'accompagner un relâchement corporel plus global.
+      Cette approche peut être combinée à mes <Link to="/chamanisme-neuchatel">soins énergétiques chamaniques</Link> et à l'<Link to="/la-kundalini">activation Kundalini</Link> afin d’accompagner un relâchement corporel plus global. Je peux aussi intégrer la <Link to="/kinesiologie-neuchatel">kinésiologie (en formation, 1re année)</Link> selon tes besoins.
     </p>
     <h2>Un espace pour accueillir ce qui se présente</h2>
     <p>
@@ -32,7 +32,7 @@ const MassageEnergetique = () => (
       Chaque séance est adaptée à ton ressenti, à tes besoins et à tes limites. Nous avançons à ton rythme, dans un cadre respectueux et bienveillant.
     </p>
     <p>
-      Au cabinet à <Link to="/acces-cabinet-bevaix">Bevaix (Neuchâtel)</Link>. Prix libre.
+      Au cabinet à <Link to="/acces-cabinet-bevaix">Bevaix (Neuchâtel)</Link>. Séance payante au prix libre, environ 2 heures. Il est possible de choisir uniquement du massage.
     </p>
     <p>
       Les séances sont un accompagnement de bien-être complémentaire : elles ne remplacent pas un suivi médical, psychologique ou de physiothérapie.

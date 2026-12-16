@@ -7,7 +7,7 @@ const DiscoverySection = () => {
     { icon: NotebookPen, label: <>Un <Link to={CARNET_PATH} className="text-primary underline underline-offset-4 hover:text-primary/80">carnet de préparation</Link> avec des clés de compréhension</> },
     { icon: Compass, label: "Une détection énergétique personnalisée des principaux blocages" },
     { icon: Sparkles, label: <>Une <a href={HUMAN_DESIGN_URL} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">lecture d'âme</a> / Human Design</> },
-    { icon: HandHeart, label: "Un soin énergétique chamanique et/ou une activation Kundalini de 15 minutes" },
+    { icon: HandHeart, label: "Une courte méditation de recouvrement d’âme" },
   ];
 
   return (
@@ -16,14 +16,14 @@ const DiscoverySection = () => {
 
       <div className="relative z-10 container mx-auto px-6 max-w-4xl">
         <p className="text-primary font-body tracking-[0.3em] uppercase text-xs text-center mb-4">
-          Offert · lecture de la colonne · entretien 30 min
+          Offert · lecture de la colonne · méditation · environ 30 min
         </p>
         <h2 className="font-heading text-3xl md:text-5xl font-light text-center mb-6 text-foreground">
           Et si une seule rencontre permettait déjà d'<span className="text-gradient-gold italic">y voir plus clair</span> ?
         </h2>
         <p className="font-body text-center text-foreground/85 text-lg leading-relaxed max-w-2xl mx-auto mb-16">
-          Je vous offre la lecture de votre colonne vertébrale et un entretien de 30 minutes pour explorer ensemble ce qui
-          se joue derrière vos blocages.
+          Je t’offre la lecture de ta colonne vertébrale et une courte méditation de recouvrement d’âme, pendant une rencontre d’environ 30 minutes pour explorer ensemble ce qui
+          se joue derrière ce que tu ressens.
         </p>
 
         <div className="border border-border bg-card/70 rounded-sm p-7 md:p-9">

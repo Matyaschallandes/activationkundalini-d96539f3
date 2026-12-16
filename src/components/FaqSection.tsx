@@ -2,8 +2,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
-    q: "En quoi consiste l'entretien offert de 30 minutes ?",
-    a: "C'est un entretien offert pour découvrir ma technique, ressentir concrètement l'énergie et identifier ensemble l'origine d'un blocage grâce au test énergétique. Sans engagement.",
+    q: "Que comprend la découverte gratuite de 30 minutes ?",
+    a: "Une lecture de la colonne vertébrale avec ses clés de guérison émotionnelles et spirituelles, et une courte méditation de recouvrement d’âme pour découvrir mon approche. Environ 30 minutes, sans engagement.",
   },
   {
     q: "Puis-je bénéficier d'un accompagnement en cas de burn-out ou de fatigue chronique ?",

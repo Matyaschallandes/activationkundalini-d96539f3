@@ -4,7 +4,7 @@ const ReikiNeuchatel = () => (
   <VillePage
     slug="/reiki-neuchatel"
     ville="Neuchâtel"
-    title="Reiki à Neuchâtel — Séance douce à Bevaix | Lecture offerte, don libre"
+    title="Reiki à Neuchâtel — Séance douce à Bevaix | Lecture offerte, prix libre"
     description="Séance de Reiki et Reiki Kundalini à Bevaix, canton de Neuchâtel : apaiser le stress, la fatigue et le mental. Lecture de la colonne vertébrale et entretien de 30 min offerts. Prix libre, présentiel ou à distance."
     keywords="reiki Neuchâtel, reiki Bevaix, praticien reiki canton de Neuchâtel, reiki kundalini, soin énergétique doux Neuchâtel"
     h1="Reiki à Neuchâtel — Un soin énergétique doux pour retrouver l'harmonie"

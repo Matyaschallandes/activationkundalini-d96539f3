@@ -1,15 +1,10 @@
 import Layout from "@/components/Layout";
 import Seo from "@/components/Seo";
 import HeroTunnel from "@/components/home/HeroTunnel";
-import BlocagesSection from "@/components/home/BlocagesSection";
 import FaqShort, { homeFaqJsonLd } from "@/components/home/FaqShort";
 import FinalCta from "@/components/home/FinalCta";
 import YearEndOffer from "@/components/home/YearEndOffer";
 import ServicesGrid from "@/components/home/ServicesGrid";
-import OfferBanner from "@/components/home/OfferBanner";
-import HomeEssentials, { AboutShort, RdvButton } from "@/components/home/HomeEssentials";
-import LatestPosts from "@/components/home/LatestPosts";
-import Precautions from "@/components/Precautions";
 import RealReviews from "@/components/RealReviews";
 import { GOOGLE_BUSINESS_URL } from "@/lib/links";
 
@@ -52,23 +47,16 @@ const Index = () => {
     <Layout>
       <Seo
         title="Guérisseur & Chamane à Neuchâtel | Activation Kundalini"
-        description="Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Lecture de colonne offerte. ★ 4,9/5 sur Google"
+        description="Matyas Challandes, guérisseur et chamane à Bevaix (NE) : activation Kundalini, soins énergétiques. Découverte gratuite de 30 minutes : lecture de colonne et méditation. Séances au prix libre."
         path="/"
         jsonLd={[organizationLd, websiteLd, homeFaqJsonLd]}
       />
       <YearEndOffer />
-      <OfferBanner />
       <HeroTunnel />
-      <BlocagesSection />
       <ServicesGrid />
-      <HomeEssentials />
       <RealReviews />
-      <AboutShort />
       <FaqShort />
-      <Precautions />
       <FinalCta />
-      <LatestPosts />
-      <div className="text-center pb-16"><RdvButton /></div>
     </Layout>
   );
 };

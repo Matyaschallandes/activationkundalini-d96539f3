@@ -49,7 +49,7 @@ const SeancesDistance = () => (
 
     <h2>Durée et prix</h2>
     <p>
-      Compte environ 1h30 à 2h pour une séance complète. La lecture de ta colonne vertébrale et un entretien de 30 minutes sont offerts ; le soin complet de 2h est à 120 CHF. Toutes les séances sont ensuite à <strong>prix libre</strong> : tu donnes ce qui te semble juste selon tes moyens. Des montants de référence sont indiqués sur la page <Link to="/offres">Offres</Link>, mais l'argent ne doit jamais être un obstacle.
+      Compte environ 1h30 à 2h pour une séance complète. La découverte gratuite dure environ 30 minutes : lecture de ta colonne vertébrale et courte méditation de recouvrement d’âme. Toutes les autres séances sont payantes à <strong>prix libre</strong> : tu donnes ce qui te semble juste selon tes moyens. Des montants de référence sont indiqués sur la page <Link to="/offres">Offres</Link>, mais l'argent ne doit jamais être un obstacle.
     </p>
 
     <h2>Le matériel nécessaire</h2>

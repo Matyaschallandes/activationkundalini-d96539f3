@@ -17,7 +17,7 @@ const serviceLd = {
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "CHF",
-    "priceSpecification": { "@type": "PriceSpecification", "price": "0", "priceCurrency": "CHF", "description": "Prix libre — donation consciente" }
+    "description": "Séances payantes au prix libre, montants de référence indicatifs. Découverte gratuite distincte d’environ 30 minutes."
   }
 };
 

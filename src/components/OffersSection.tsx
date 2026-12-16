@@ -3,6 +3,7 @@ import { useState } from "react";
 import ContactFormDialog from "./ContactFormDialog";
 import { useStripeCheckout } from "@/hooks/useStripeCheckout";
 import { isPaymentsConfigured } from "@/lib/stripe";
+import { sessionOffer } from "@/lib/sessionOffer";
 
 const offers = [
   {
@@ -246,7 +247,7 @@ const OffersSection = () => {
           Choisis ton <span className="text-gradient-gold italic">niveau d'engagement</span>
         </h2>
         <p className="font-body text-muted-foreground/80 text-center text-sm max-w-2xl mx-auto mb-6 italic leading-relaxed">
-          Hormis le soin complet de 2h à 120 CHF, toutes les offres sont en don libre, avec un prix indicatif. L'argent ne doit jamais être un frein à ta transformation — si tu traverses une période difficile, on en discute et on trouve une solution ensemble. En énergétique, un échange — même symbolique — est essentiel pour que le travail porte ses fruits.
+          Toutes les séances sont payantes au prix libre, y compris le soin complet : tu choisis ta contribution selon tes moyens. Les montants ci-dessous sont des repères indicatifs, pas des prix imposés. La découverte d’environ 30 minutes est gratuite.
         </p>
         <div className="glow-line w-24 mx-auto mb-12" />
 
@@ -255,23 +256,23 @@ const OffersSection = () => {
             <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">Offert</p>
             <h3 className="font-heading text-2xl text-foreground mb-3">Lecture de la colonne vertébrale</h3>
             <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
-              Je te transmets au préalable la lecture de ta colonne vertébrale avec ses clés de guérison, et je détecte d'éventuelles dissociations ou pertes d'âme à réintégrer.
+              Je te transmets au préalable une lecture symbolique de ta colonne vertébrale avec ses clés de guérison émotionnelles et spirituelles. Notre rencontre comprend une courte méditation de recouvrement d’âme pour découvrir mon approche.
             </p>
-            <p className="font-body text-sm text-foreground/75 mb-6">Comprend un entretien de 30 minutes maximum (sans soin).</p>
+            <p className="font-body text-sm text-foreground/75 mb-6">Gratuit · environ {sessionOffer.discovery.durationMinutes} minutes · sans engagement.</p>
             <a href="/offre-decouverte-gratuite" className="inline-flex rounded-full bg-gradient-gold px-5 py-2.5 font-body text-sm font-semibold text-primary-foreground">Demander ma lecture offerte</a>
           </div>
           <div className="rounded-sm border border-primary bg-card p-8 shadow-gold ring-1 ring-primary/30 lg:col-span-2">
-            <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">Soin complet · environ 2h</p>
+            <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-primary mb-3">Soin complet · environ {sessionOffer.completeSession.durationMinutes / 60}h</p>
             <h3 className="font-heading text-3xl text-foreground mb-1">Le soin complet</h3>
-            <p className="mb-4"><span className="font-heading text-5xl text-gradient-gold">120</span><span className="ml-2 font-body text-sm text-muted-foreground">CHF</span></p>
+            <p className="mb-4"><span className="font-heading text-4xl text-gradient-gold">Prix libre</span></p>
             <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
-              Un soin qui réunit chamanisme, kinésiologie, massage du ventre (le hara, où sont stockées beaucoup de nos émotions), libération du psoas et de différents points du corps, acupression, massage des méridiens, de la tête et de la mâchoire, méthodes de reboutement, énergétique et activation de la Kundalini.
+              Un accompagnement personnalisé qui associe chamanisme, énergétique, kinésiologie (en formation, 1re année), activation Kundalini et massage. Je travaille sur les méridiens, les points d’acupression, la tête, la mâchoire, le ventre (hara), le psoas et différents points du corps, avec des pressions adaptées à ton confort et des méthodes de reboutement.
             </p>
             <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
-              On peut aller explorer n'importe quelle date où il y a eu un traumatisme, comprendre le message profond et le libérer pour que l'énergie se remette à circuler. Ce soin est particulièrement conseillé si tu traverses des douleurs, un burn-out, un manque de sens, de la fatigue ou une baisse de moral.
+              Nous accueillons les sensations et les émotions pour favoriser la détente et la reconnexion à toi. Les thèmes de l’enfance ou d’avant la naissance peuvent être abordés comme pistes symboliques, sans établir de diagnostic ni de souvenirs.
             </p>
             <p className="font-body text-sm leading-relaxed text-foreground/75 mb-4">
-              Il est aussi possible de faire uniquement du massage, dont le massage du ventre. Toutes les séances durent environ 2 heures ; les autres séances sont en don libre.
+              Il est aussi possible de faire uniquement du massage, dont le massage du ventre. Une séance complète dure environ 2 heures et reste payante au prix libre.
             </p>
             <p className="font-body text-xs text-muted-foreground">Accompagnement de bien-être : il ne remplace pas un suivi médical ou psychologique.</p>
           </div>
@@ -317,7 +318,8 @@ const OffersSection = () => {
                   <span className="font-heading text-3xl text-gradient-gold">Gratuite</span>
                 ) : (
                   <>
-                    <span className="font-heading text-5xl text-gradient-gold">{offer.price}</span>
+                    <span className="block font-heading text-3xl text-gradient-gold">Prix libre</span>
+                    <span className="font-body text-sm text-muted-foreground">Repère indicatif : {offer.price}</span>
                     <span className="text-muted-foreground font-body text-sm ml-2">CHF</span>
                   </>
                 )}
@@ -341,7 +343,7 @@ const OffersSection = () => {
                     className="w-full inline-flex items-center justify-center gap-2 font-body text-sm font-semibold tracking-wider uppercase py-3 rounded-sm transition-all duration-300 bg-gradient-gold text-primary-foreground hover:shadow-gold"
                   >
                     <CreditCard className="w-4 h-4" />
-                    Payer {offer.price} CHF en ligne
+                    Contribuer {offer.price} CHF en ligne
                   </button>
                 )}
                 <button
@@ -371,7 +373,7 @@ const OffersSection = () => {
             À la <span className="text-gradient-gold italic">carte</span>
           </h2>
           <p className="font-body text-muted-foreground/80 text-center text-xs max-w-lg mx-auto mb-4 italic">
-            Prix indicatifs · Dons bienvenus · On s'adapte à ta situation
+            Prix libre · Montants de référence indicatifs · On s’adapte à ta situation
           </p>
           <div className="glow-line w-16 mx-auto mb-12" />
 
@@ -402,7 +404,8 @@ const OffersSection = () => {
                     <span className="font-heading text-3xl text-gradient-gold">{offer.price}</span>
                   ) : (
                     <>
-                      <span className="font-heading text-5xl text-gradient-gold">{offer.price}</span>
+                      <span className="block font-heading text-3xl text-gradient-gold">Prix libre</span>
+                    <span className="font-body text-sm text-muted-foreground">Repère indicatif : {offer.price}</span>
                       <span className="text-muted-foreground font-body text-sm ml-2">CHF</span>
                     </>
                   )}
@@ -426,7 +429,7 @@ const OffersSection = () => {
                       className="w-full inline-flex items-center justify-center gap-2 font-body text-sm font-semibold tracking-wider uppercase py-3 rounded-sm transition-all duration-300 bg-gradient-gold text-primary-foreground hover:shadow-gold"
                     >
                       <CreditCard className="w-4 h-4" />
-                      Payer {offer.price} CHF en ligne
+                      Contribuer {offer.price} CHF en ligne
                     </button>
                   )}
                   <button
